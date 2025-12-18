@@ -1,0 +1,45 @@
+@tailwind base;
+
+h1 {
+  @apply text-3xl #{!important};
+}
+h2 {
+  @apply text-2xl #{!important};
+}
+h3 {
+  @apply text-xl #{!important};
+}
+
+@tailwind components;
+@tailwind utilities;
+
+@import "admin";
+@import "widget";
+@import "homepage";
+@import "slick";
+@import "text";
+@import "logo";
+@import "quote";
+@import "nprogress";
+@import "work-card";
+@import "hamburger/hamburger";
+
+.menu {
+  &-link {
+    color: #828282;
+    &:hover {
+      @apply text-red;
+    }
+    &--active {
+      @apply text-red;
+    }
+  }
+  &-title {
+    color: #828282;
+  }
+}
+
+html { scroll-behavior: smooth; }
+
+// fix react slick in flex container
+* { min-height: 0; min-width: 0; }

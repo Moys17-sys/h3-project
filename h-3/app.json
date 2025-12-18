@@ -1,0 +1,10 @@
+{
+  "apps": [
+    {
+      "name": "app",
+      "script": "npm run start:production",
+      "error_file": "./logs/err.log",
+      "out_file": "./logs/out.log",
+    }
+  ]
+}
